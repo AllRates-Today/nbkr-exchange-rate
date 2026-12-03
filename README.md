@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-02 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-03 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -47,10 +47,10 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | BYR | KGS | reference | 0.003402 |
 | CAD | KGS | reference | 61.3964 |
 | CHF | KGS | reference | 104.5677 |
-| CNY | KGS | reference | 13.1387 |
+| CNY | KGS | reference | 13.1296 |
 | CZK | KGS | reference | 3.9243 |
 | DKK | KGS | reference | 12.8308 |
-| EUR | KGS | reference | 95.4601 |
+| EUR | KGS | reference | 94.9707 |
 | GBP | KGS | reference | 114.7912 |
 | GEL | KGS | reference | 33.7423 |
 | HKD | KGS | reference | 11.1685 |
@@ -61,7 +61,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | JPY | KGS | reference | 0.54845 |
 | KRW | KGS | reference | 0.0656 |
 | KWD | KGS | reference | 283.1013 |
-| KZT | KGS | reference | 0.1918 |
+| KZT | KGS | reference | 0.1925 |
 | MDL | KGS | reference | 4.7647 |
 | MNT | KGS | reference | 0.0242 |
 | MYR | KGS | reference | 21.2129 |
@@ -70,7 +70,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | OMR | KGS | reference | 227.137 |
 | PKR | KGS | reference | 0.3165 |
 | PLN | KGS | reference | 21.4643 |
-| RUB | KGS | reference | 1.0605 |
+| RUB | KGS | reference | 1.0562 |
 | SAR | KGS | reference | 23.3107 |
 | SEK | KGS | reference | 8.5706 |
 | SGD | KGS | reference | 67.8275 |
@@ -80,7 +80,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | TRY | KGS | reference | 1.7219 |
 | TWD | KGS | reference | 2.654 |
 | UAH | KGS | reference | 1.9387 |
-| USD | KGS | reference | 87.4497 |
+| USD | KGS | reference | 87.45 |
 | UZS | KGS | reference | 0.00729 |
 | VND | KGS | reference | 0.00338 |
 | XDR | KGS | reference | 117.3353 |
