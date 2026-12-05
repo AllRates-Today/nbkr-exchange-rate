@@ -32,58 +32,58 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-05 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KGS | reference | 23.8095 |
-| AFN | KGS | reference | 1.3058 |
-| AMD | KGS | reference | 0.24273 |
-| AUD | KGS | reference | 58.3991 |
+| AED | KGS | reference | 23.8108 |
+| AFN | KGS | reference | 1.3093 |
+| AMD | KGS | reference | 0.2429 |
+| AUD | KGS | reference | 57.5202 |
 | AZN | KGS | reference | 51.4412 |
-| BHD | KGS | reference | 231.9444 |
-| BRL | KGS | reference | 15.4709 |
-| BYN | KGS | reference | 29.0908 |
+| BHD | KGS | reference | 231.9321 |
+| BRL | KGS | reference | 15.4496 |
+| BYN | KGS | reference | 28.8338 |
 | BYR | KGS | reference | 0.003402 |
-| CAD | KGS | reference | 61.3964 |
-| CHF | KGS | reference | 104.5677 |
-| CNY | KGS | reference | 13.1331 |
-| CZK | KGS | reference | 3.9243 |
-| DKK | KGS | reference | 12.8308 |
-| EUR | KGS | reference | 94.6248 |
-| GBP | KGS | reference | 114.7912 |
-| GEL | KGS | reference | 33.7423 |
-| HKD | KGS | reference | 11.1685 |
-| HUF | KGS | reference | 0.25914 |
-| IDR | KGS | reference | 0.00478 |
-| INR | KGS | reference | 0.9413 |
-| IRR | KGS | reference | 0.000045 |
-| JPY | KGS | reference | 0.54845 |
-| KRW | KGS | reference | 0.0656 |
-| KWD | KGS | reference | 283.1013 |
-| KZT | KGS | reference | 0.1912 |
-| MDL | KGS | reference | 4.7647 |
+| CAD | KGS | reference | 61.2609 |
+| CHF | KGS | reference | 102.3825 |
+| CNY | KGS | reference | 13.1118 |
+| CZK | KGS | reference | 3.871 |
+| DKK | KGS | reference | 12.6374 |
+| EUR | KGS | reference | 94.4679 |
+| GBP | KGS | reference | 113.051 |
+| GEL | KGS | reference | 33.7606 |
+| HKD | KGS | reference | 11.1633 |
+| HUF | KGS | reference | 0.2553 |
+| IDR | KGS | reference | 0.00475 |
+| INR | KGS | reference | 0.9403 |
+| IRR | KGS | reference | 0.000044 |
+| JPY | KGS | reference | 0.54286 |
+| KRW | KGS | reference | 0.0661 |
+| KWD | KGS | reference | 282.5525 |
+| KZT | KGS | reference | 0.1905 |
+| MDL | KGS | reference | 4.7051 |
 | MNT | KGS | reference | 0.0242 |
-| MYR | KGS | reference | 21.2129 |
-| NOK | KGS | reference | 8.9986 |
-| NZD | KGS | reference | 47.9751 |
+| MYR | KGS | reference | 20.8986 |
+| NOK | KGS | reference | 8.8131 |
+| NZD | KGS | reference | 46.9607 |
 | OMR | KGS | reference | 227.137 |
 | PKR | KGS | reference | 0.3165 |
-| PLN | KGS | reference | 21.4643 |
+| PLN | KGS | reference | 21.2389 |
 | RUB | KGS | reference | 1.0549 |
-| SAR | KGS | reference | 23.3107 |
-| SEK | KGS | reference | 8.5706 |
-| SGD | KGS | reference | 67.8275 |
-| THB | KGS | reference | 2.5815 |
-| TJS | KGS | reference | 9.4464 |
+| SAR | KGS | reference | 23.2979 |
+| SEK | KGS | reference | 8.3785 |
+| SGD | KGS | reference | 67.4326 |
+| THB | KGS | reference | 2.5683 |
+| TJS | KGS | reference | 9.3799 |
 | TMT | KGS | reference | 24.9857 |
-| TRY | KGS | reference | 1.7219 |
-| TWD | KGS | reference | 2.654 |
-| UAH | KGS | reference | 1.9387 |
-| USD | KGS | reference | 87.4496 |
-| UZS | KGS | reference | 0.00729 |
-| VND | KGS | reference | 0.00338 |
-| XDR | KGS | reference | 117.3353 |
+| TRY | KGS | reference | 1.716 |
+| TWD | KGS | reference | 2.648 |
+| UAH | KGS | reference | 1.9301 |
+| USD | KGS | reference | 87.45 |
+| UZS | KGS | reference | 0.00725 |
+| VND | KGS | reference | 0.00335 |
+| XDR | KGS | reference | 116.9102 |
 
 </details>
 
