@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-11 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2026-12-11.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -47,10 +47,10 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | BYR | KGS | reference | 0.003402 |
 | CAD | KGS | reference | 61.2609 |
 | CHF | KGS | reference | 102.3825 |
-| CNY | KGS | reference | 13.1008 |
+| CNY | KGS | reference | 13.1036 |
 | CZK | KGS | reference | 3.871 |
 | DKK | KGS | reference | 12.6374 |
-| EUR | KGS | reference | 95.0232 |
+| EUR | KGS | reference | 94.9095 |
 | GBP | KGS | reference | 113.051 |
 | GEL | KGS | reference | 33.7606 |
 | HKD | KGS | reference | 11.1633 |
@@ -61,7 +61,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | JPY | KGS | reference | 0.54286 |
 | KRW | KGS | reference | 0.0661 |
 | KWD | KGS | reference | 282.5525 |
-| KZT | KGS | reference | 0.1863 |
+| KZT | KGS | reference | 0.1875 |
 | MDL | KGS | reference | 4.7051 |
 | MNT | KGS | reference | 0.0242 |
 | MYR | KGS | reference | 20.8986 |
@@ -70,7 +70,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | OMR | KGS | reference | 227.137 |
 | PKR | KGS | reference | 0.3165 |
 | PLN | KGS | reference | 21.2389 |
-| RUB | KGS | reference | 1.0548 |
+| RUB | KGS | reference | 1.0641 |
 | SAR | KGS | reference | 23.2979 |
 | SEK | KGS | reference | 8.3785 |
 | SGD | KGS | reference | 67.4326 |
