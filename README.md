@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2027-01-01 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2027-01-01.</summary>
+<summary>Table as text: published 2027-01-02 by National Bank of the Kyrgyz Republic — 48 rates. Updated 2027-01-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
